@@ -10,6 +10,8 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_marginTop="8dp"
+        android:layout_marginStart="8dp"
+        android:layout_marginEnd="8dp"
         android:autofillHints="longitude"
         android:hint="@string/label_longitude"
         android:inputType="numberDecimal" />
@@ -18,9 +20,36 @@
         android:id="@+id/joystick_latitude"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:layout_marginEnd="8dp"
         android:autofillHints="latitude"
         android:hint="@string/label_latitude"
         android:inputType="numberDecimal" />
+
+    <RadioGroup
+        android:id="@+id/RadioGroupMapType"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:layout_marginEnd="8dp"
+        android:orientation="horizontal">
+
+        <RadioButton
+            android:id="@+id/pos_type_bd"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:checked="true"
+            android:text="@string/input_latlng_baidu" />
+
+        <RadioButton
+            android:id="@+id/pos_type_gps"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/input_latlng_gps" />
+    </RadioGroup>
+
 
     <LinearLayout
         android:layout_width="match_parent"
@@ -38,7 +67,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:theme="@style/AppTheme.Button"
-            android:text="@string/joystick_input_cancel"/>
+            android:text="@string/input_latlng_cancel"/>
 
         <Space
             android:layout_width="0dp"
@@ -48,7 +77,7 @@
             android:id="@+id/joystick_latlng_ok"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="@string/joystick_input_ok"/>
+            android:text="@string/input_latlng_ok"/>
 
         <Space
             android:layout_width="0dp"
