@@ -4,6 +4,7 @@ about: If you find some bugs, please use this template.
 title: "[BUG] Report bug"
 labels: bug
 assignees: ''
+
 ---
 
 <!-- ⚠️⚠️ 不要删除这些注释 ⚠️⚠️ -->
@@ -11,22 +12,22 @@ assignees: ''
 <!-- 请先搜索有无同类问题，避免报告重复问题 -->
 <!-- Please search existing issues to avoid creating duplicates. -->
 
-### 问题描述 Bug description
+### 问题描述 / Bug description
 
 
 
 <!-- 请在上方详细地描述问题。 -->
 <!-- Please describe the bug in detail above. -->
 
-### 版本信息 Version Info
+### 版本信息 / Version Info
 
-- 影梭版本 GoGoGo Version : 
-- 系统版本 OS Version : 
+- 影梭版本 / GoGoGo Version : 
+- 系统版本 / OS Version : 
 
 <!-- 请在上方描述出问题的影梭版本及使用的系统版本。 -->
 <!-- Please describe version of GoGoGo and used OS above. -->
 
-### 复现步骤 Steps to Reproduce
+### 复现步骤 / Steps to Reproduce
 
 1. 
 2. 
